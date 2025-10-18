@@ -1,0 +1,2 @@
+NeuroTab is an AI-powered Chrome extension and cognitive analysis platform that detects, models, and optimizes your tab-switching behavior to reduce information overload and context-switching fatigue.
+By applying machine learning and behavioral analytics, NeuroTab helps professionals — especially in tech, design, and product fields — stay focused, prioritize tasks, and boost productivity during their workday.
